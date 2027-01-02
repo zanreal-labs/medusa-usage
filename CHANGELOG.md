@@ -9,10 +9,16 @@ registry, not merge dates on `main` - see [Releasing](./README.md#releasing).
 
 ## [Unreleased]
 
+Nothing yet.
+
+## [0.3.0] - 2027-01-02
+
 ### Changed
 
-- Built and tested against Medusa 2.25.4 (was 2.23.0); the peer dependencies pin 2.25.4, so
-  install it alongside that Medusa version.
+- Built and tested against Medusa 2.25.9 (was 2.23.0 in 0.2.0); the peer
+  dependencies pin 2.25.9, so install it alongside that Medusa version and stay on 0.2.0 with
+  Medusa 2.23.0.
+- The package author is ZanReal.
 
 ## [0.2.0] - 2026-11-22
 
@@ -58,7 +64,8 @@ First public release. MIT, published from CI with npm provenance.
 - **Admin usage screen**, in English and Polish.
 - Builds on `prepare`, so a git dependency resolves without a manual build step.
 
-[Unreleased]: https://github.com/zanreal-labs/medusa-usage/compare/v0.2.0...HEAD
+[Unreleased]: https://github.com/zanreal-labs/medusa-usage/compare/v0.3.0...HEAD
+[0.3.0]: https://github.com/zanreal-labs/medusa-usage/compare/v0.2.0...v0.3.0
 [0.2.0]: https://github.com/zanreal-labs/medusa-usage/compare/v0.1.1...v0.2.0
 [0.1.1]: https://github.com/zanreal-labs/medusa-usage/releases/tag/v0.1.1
 [0.1.0]: https://github.com/zanreal-labs/medusa-usage/releases/tag/v0.1.0
